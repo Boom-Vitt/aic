@@ -13,7 +13,7 @@ license-files = ["LICENSE", "NOTICE"]
 dependencies = []
 
 [project.optional-dependencies]
-mcp = ["mcp==2.3.0"]
+mcp = ["mcp==2.4.0"]
 
 [project.scripts]
 aic = "aic_quickstart.cli:main"
